@@ -1,0 +1,88 @@
+{
+  "tables": {
+    "branches": {
+      "count": 2,
+      "sha256": "6efa576690dce60d202259341af2a2a8fa7a05a722275fc85bcd0f935dc221a6",
+      "columns": [
+        "id",
+        "code",
+        "name",
+        "is_seeded"
+      ]
+    },
+    "departments": {
+      "count": 6,
+      "sha256": "6977e5d18f18fa37687aefa700649f402fac23491a4c711dfc41280d122456a6",
+      "columns": [
+        "id",
+        "code",
+        "name",
+        "is_seeded"
+      ]
+    },
+    "users": {
+      "count": 9,
+      "sha256": "8c574e68fc892784dd73a641f76bdd87090dad06ae1b8526174a83fc5d00748d",
+      "columns": [
+        "id",
+        "email",
+        "patient_id",
+        "is_seeded"
+      ]
+    },
+    "patients": {
+      "count": 55,
+      "sha256": "612bb88e396165d10ae0e4e9ae8e78ab648e142db5efa62f9096ab25f5a0501b",
+      "columns": [
+        "id",
+        "code",
+        "full_name",
+        "dob",
+        "is_seeded"
+      ]
+    },
+    "formulary": {
+      "count": 42,
+      "sha256": "e5fa82c7ce1e0f75986932c91ab2df87851a24ce06eb5f98458167095714850f",
+      "columns": [
+        "id",
+        "sku",
+        "generic_name",
+        "is_seeded"
+      ]
+    },
+    "invoices": {
+      "count": 20,
+      "sha256": "85c9faf7da73f144636b57d396ff086507627b9831a2e3b897abf91ee780c8ca",
+      "columns": [
+        "id",
+        "code",
+        "patient_id",
+        "amount_cents",
+        "is_seeded"
+      ]
+    },
+    "lab_orders": {
+      "count": 18,
+      "sha256": "8f0041b59027d1e43f072acb66d54b469f52023ea30c30b3bc7af0076523b010",
+      "columns": [
+        "id",
+        "code",
+        "patient_id",
+        "test_code",
+        "is_seeded"
+      ]
+    },
+    "insurance_claims": {
+      "count": 12,
+      "sha256": "441506e781a65ca8ab7b0513c579762a1a27dc5d3a0ad3927e459b94711d40b4",
+      "columns": [
+        "id",
+        "code",
+        "patient_id",
+        "amount_cents",
+        "is_seeded"
+      ]
+    }
+  }
+}

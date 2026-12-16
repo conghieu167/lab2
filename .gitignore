@@ -1,0 +1,11 @@
+.venv/
+.deps/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+frontend/node_modules/
+frontend/.npm-cache/
+frontend/*.tsbuildinfo
+data/*.db*
+logs/
+.smoke_runtime.py
